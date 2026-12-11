@@ -20,7 +20,7 @@
 
 ---
 
-### 📈 GitHub & LeetCode Stats
+### 📈 LeetCode Stats
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=developwithsourav&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165"/>
